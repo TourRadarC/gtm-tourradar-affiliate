@@ -1,0 +1,5 @@
+homepage: "https://github.com/TourRadarC/gtm-tourradar-affiliate"
+documentation: "https://github.com/TourRadarC/gtm-tourradar-affiliate#readme"
+versions:
+  - sha: 6073af1f33a4804b795e980255406cd0094ee091
+    changeNotes: Initial release.
